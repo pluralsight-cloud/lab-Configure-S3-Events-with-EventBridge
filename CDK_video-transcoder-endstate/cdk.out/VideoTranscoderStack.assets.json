@@ -1,0 +1,34 @@
+{
+  "version": "48.0.0",
+  "files": {
+    "6e8eb3ef09ba5b77d5bf5bd452db33bde1f128dc809b69802825dfc9cc3cbcd2": {
+      "displayName": "LabCheckerFn/LabCheckerFn/Code",
+      "source": {
+        "path": "asset.6e8eb3ef09ba5b77d5bf5bd452db33bde1f128dc809b69802825dfc9cc3cbcd2",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-8d51384f": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "6e8eb3ef09ba5b77d5bf5bd452db33bde1f128dc809b69802825dfc9cc3cbcd2.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "619811632a9b54c86dd9bc1b8c88f780d0535df31596a96b3d204a953a640d84": {
+      "displayName": "VideoTranscoderStack Template",
+      "source": {
+        "path": "VideoTranscoderStack.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-7af9206f": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "619811632a9b54c86dd9bc1b8c88f780d0535df31596a96b3d204a953a640d84.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
